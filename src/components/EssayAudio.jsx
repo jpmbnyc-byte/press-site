@@ -9,7 +9,7 @@ export default function EssayAudio({ recording, title }) {
       <div className="flex flex-wrap items-center justify-between gap-3 mb-3">
         <h2 className="flex items-center gap-2 font-heading text-base text-[var(--hw-ink)]">
           <Headphones size={16} aria-hidden="true" />
-          Listen to this essay
+          {recording.label || 'Listen to this essay'}
           <span className="font-mono text-xs text-[var(--hw-muted)]">{recording.duration}</span>
         </h2>
         <label className="hw-label text-[var(--hw-muted)]">
