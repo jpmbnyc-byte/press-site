@@ -158,7 +158,18 @@ export default function Article() {
   const figure = editorialImage && (
     <figure className={recording ? 'hw-essay-figure hw-audio-essay-figure' : 'hw-essay-figure'}>
       <img src={editorialImage.src} alt={editorialImage.alt} loading="eager" decoding="async" />
-      <figcaption className="hw-media-caption">{editorialImage.caption}</figcaption>
+      <figcaption className="hw-media-caption">
+        {editorialImage.caption}
+        {article.slug === 'slow-sacrifice' && (
+          <>
+            {' '}
+            <a className="underline underline-offset-2" href="https://collections.britishart.yale.edu/catalog/tms:28227">
+              Yale Center for British Art
+            </a>
+            {', Paul Mellon Collection.'}
+          </>
+        )}
+      </figcaption>
     </figure>
   );
 
