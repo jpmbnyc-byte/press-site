@@ -4,6 +4,10 @@
 
 JP Bobo
 
+[Proposed hero photograph · The Met](https://www.metmuseum.org/art/collection/search/278880)
+
+*Walker Evans. Subway passengers, New York City, January 17, 1941. One of five 35mm frames. The Metropolitan Museum of Art, Walker Evans Archive, 1994 (1994.253.574). © Walker Evans Archive, The Metropolitan Museum of Art.*
+
 ---
 
 It is raining.
