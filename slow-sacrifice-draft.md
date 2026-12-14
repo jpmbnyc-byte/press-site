@@ -4,6 +4,10 @@
 
 JP Bobo
 
+[Alternate hero drawing · Yale Center for British Art](https://images.collections.yale.edu/iiif/2/ycba:cd5b6983-ae6a-4050-9f66-9f124c656750/full/full/0/default.jpg)
+
+*Digital Image: Yale Center for British Art. Artist, title and reuse terms pending verification.*
+
 [Proposed hero photograph · The Met](https://www.metmuseum.org/art/collection/search/278880)
 
 *Walker Evans. Subway passengers, New York City, January 17, 1941. One of five 35mm frames. The Metropolitan Museum of Art, Walker Evans Archive, 1994 (1994.253.574). © Walker Evans Archive, The Metropolitan Museum of Art.*
