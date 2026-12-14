@@ -8,5 +8,13 @@
   "status": "draft",
   "access_level": "free",
   "featured": false,
-  "reading_time_mins": 11
+  "reading_time_mins": 11,
+  "hero_image_alt": "A woman in a dark hat looks to her left, her hands resting on a folded newspaper. A man beside her holds another paper in the dim subway car.",
+  "hero_image_caption": "Walker Evans. Subway passengers, New York City, January 17, 1941. One of five 35mm frames. The Metropolitan Museum of Art, Walker Evans Archive, 1994 (1994.253.574).",
+  "hero_image_photographer": "Walker Evans",
+  "hero_image_location": "New York City",
+  "hero_image_date_label": "January 17, 1941",
+  "hero_image_collection": "The Metropolitan Museum of Art, Walker Evans Archive, 1994 (1994.253.574)",
+  "hero_image_source_url": "https://www.metmuseum.org/art/collection/search/278880",
+  "hero_image_rights": "© Walker Evans Archive, The Metropolitan Museum of Art"
 }
