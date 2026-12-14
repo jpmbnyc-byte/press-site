@@ -9,12 +9,12 @@
   "access_level": "free",
   "featured": false,
   "reading_time_mins": 11,
-  "hero_image_alt": "A woman in a dark hat looks to her left, her hands resting on a folded newspaper. A man beside her holds another paper in the dim subway car.",
-  "hero_image_caption": "Walker Evans. Subway passengers, New York City, January 17, 1941. One of five 35mm frames. The Metropolitan Museum of Art, Walker Evans Archive, 1994 (1994.253.574).",
-  "hero_image_photographer": "Walker Evans",
-  "hero_image_location": "New York City",
-  "hero_image_date_label": "January 17, 1941",
-  "hero_image_collection": "The Metropolitan Museum of Art, Walker Evans Archive, 1994 (1994.253.574)",
-  "hero_image_source_url": "https://www.metmuseum.org/art/collection/search/278880",
-  "hero_image_rights": "© Walker Evans Archive, The Metropolitan Museum of Art"
+  "hero_image_alt": "A face with downcast eyes, drawn in brown ink on beige paper. Loose loops suggest curls above the forehead.",
+  "hero_image_caption": "Benjamin Robert Haydon, Portrait Study, undated. Pen and brown ink on medium, slightly textured, beige wove paper. Yale Center for British Art, Paul Mellon Collection, B1977.14.2607.",
+  "hero_image_photographer": "Benjamin Robert Haydon",
+  "hero_image_date_label": "undated",
+  "hero_image_collection": "Yale Center for British Art, Paul Mellon Collection, B1977.14.2607",
+  "hero_image_source_url": "https://collections.britishart.yale.edu/catalog/tms:28227",
+  "hero_image_rights": "Public Domain",
+  "hero_image_url": "https://images.collections.yale.edu/iiif/2/ycba:cd5b6983-ae6a-4050-9f66-9f124c656750/full/full/0/default.jpg"
 }
