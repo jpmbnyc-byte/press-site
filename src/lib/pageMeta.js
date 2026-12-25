@@ -1,3 +1,4 @@
+import { publicAuthorName } from './authorName.js';
 /**
  * Client-side document meta updates for browsers and in-app navigation.
  * Vercel Routing Middleware supplies the initial essay head to crawlers.
@@ -6,7 +7,7 @@
 import { SITE_URL } from '@/lib/site';
 
 const SITE_DESCRIPTION =
-  'Journaling the climate within and around us. Essays on emotional climate, faith, bliss, diaspora, and the interior life by JP Bobo.';
+  'Journaling the climate within and around us. Essays on emotional climate, faith, bliss, diaspora, and the interior life by Jean Bobo.';
 const HOME_SHARE_IMAGE =
   'https://tile.loc.gov/storage-services/service/pnp/fsa/8c36000/8c36500/8c36556v.jpg?v=20260817-home-hero';
 
@@ -101,7 +102,7 @@ export function setEssayPageMeta(article) {
   const description =
     article.excerpt ||
     article.subtitle ||
-    `An essay from ${series} by ${article.author_name || 'JP Bobo'}.`;
+    `An essay from ${series} by ${publicAuthorName(article.author_name)}.`;
   const image = `${SITE_URL}/og/${encodeURIComponent(article.slug)}?v=${essayShareRevision(article)}`;
   const url = `${SITE_URL}/journal/${article.slug}`;
 

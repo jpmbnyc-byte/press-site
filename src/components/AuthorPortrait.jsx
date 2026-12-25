@@ -7,7 +7,7 @@ export const AUTHOR_PORTRAIT_FALLBACK =
 /**
  * Minimal gold-circle author portrait for article bylines and author marks.
  */
-export default function AuthorPortrait({ size = 'md', className = '', alt = 'JP Bobo', src }) {
+export default function AuthorPortrait({ size = 'md', className = '', alt = 'Jean Bobo', src }) {
   const sizeClass =
     size === 'sm' ? 'w-10 h-10' : size === 'lg' ? 'w-16 h-16' : size === 'xl' ? 'w-24 h-24' : 'w-12 h-12';
   const imgSrc = src || AUTHOR_PORTRAIT_SRC;
