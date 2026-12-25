@@ -1,3 +1,4 @@
+import { publicAuthorName } from '@/lib/authorName';
 import { useState, useEffect, useMemo } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { base44 } from '@/api/base44Client';
@@ -293,7 +294,7 @@ export default function Journal() {
                   {article.excerpt}
                 </p>
                 <div className="font-mono text-[8px] tracking-[0.15em] uppercase text-[var(--hw-ink3)]">
-                  {article.author_name || 'JP Bobo'} · {published || 'Publication date forthcoming'} · {article.reading_time_mins || 9} min read
+                  {publicAuthorName(article.author_name)} · {published || 'Publication date forthcoming'} · {article.reading_time_mins || 9} min read
                 </div>
               </Link>
             );

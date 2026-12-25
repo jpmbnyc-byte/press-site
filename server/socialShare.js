@@ -1,3 +1,4 @@
+import { publicAuthorName } from '../src/lib/authorName.js';
 import { createClient } from '@base44/sdk';
 import { getEditorialImage } from '../src/lib/editorialImages.js';
 
@@ -64,7 +65,7 @@ export function applyArticleMeta(html, article) {
   const description =
     article.excerpt ||
     article.subtitle ||
-    `An essay from ${series} by ${article.author_name || 'JP Bobo'}.`;
+    `An essay from ${series} by ${publicAuthorName(article.author_name)}.`;
   const canonical = `${SITE_URL}/journal/${encodeURIComponent(article.slug)}`;
   const hero = articleHero(article);
   const image = shareImageUrl(article);

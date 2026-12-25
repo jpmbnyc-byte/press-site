@@ -1,3 +1,4 @@
+import { publicAuthorName } from '@/lib/authorName';
 import { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import ReactMarkdown from 'react-markdown';
@@ -199,7 +200,7 @@ export default function Article() {
         <div className="flex items-center gap-4 pb-8 border-b border-[var(--hw-rule)]">
           <AuthorPortrait size="md" />
           <div className="flex flex-col gap-[2px]">
-            <div className="hw-label text-[var(--hw-ink)]">{article.author_name || 'JP Bobo'}</div>
+            <div className="hw-label text-[var(--hw-ink)]">{publicAuthorName(article.author_name)}</div>
             <div className="hw-label text-[var(--hw-muted)]">
               {published || 'Publication date forthcoming'} · {article.reading_time_mins || 9} min read
             </div>

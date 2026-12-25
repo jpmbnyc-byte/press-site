@@ -15,7 +15,7 @@ export default function Footer() {
               The emotional climate of modern life.
             </p>
             <p className="font-mono text-[8px] tracking-[0.15em] uppercase text-[var(--hw-ink3)] mt-5">
-              © JP Bobo 2026 · PBWY™
+              © Jean Bobo 2026 · PBWY™
             </p>
           </div>
           <div>

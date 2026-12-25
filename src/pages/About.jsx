@@ -118,7 +118,7 @@ export default function About() {
           <div className="flex-shrink-0">
             <img
               src="/jp-bobo.jpg"
-              alt="JP Bobo, founder of Human Weather"
+              alt="Jean Bobo, founder of Human Weather"
               className="w-44 sm:w-52 h-56 sm:h-72 object-cover object-[center_18%] border border-[rgba(154,125,46,0.4)]"
               onError={(e) => {
                 e.currentTarget.src =
@@ -126,7 +126,7 @@ export default function About() {
               }}
             />
             <div className="font-mono text-[10px] tracking-[0.2em] uppercase text-[var(--hw-ink)] mt-3">
-              JP Bobo
+              Jean Bobo
             </div>
             <div className="font-serif italic text-sm text-[var(--hw-ink3)]">
               Bayonne NJ · Crown Heights Brooklyn
@@ -135,7 +135,7 @@ export default function About() {
           <div>
             <div className="space-y-4 font-serif text-lg leading-relaxed text-[var(--hw-ink2)]">
               <p>
-                JP comes from sales operations — the world of pipelines, forecasts, and measurable proximity.
+                Jean comes from sales operations — the world of pipelines, forecasts, and measurable proximity.
                 He brings that diagnostic instinct to the interior life, asking the same questions business asks
                 of its relationships: how close are we, actually? How direct? How sustained?
               </p>

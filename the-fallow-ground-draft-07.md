@@ -374,4 +374,4 @@ Neither are we, once the hand goes into the dirt.
 
 ✦
 
-*Human Weather · humanweather.press · © JP Bobo 2026 · PBWY™*
+*Human Weather · humanweather.press · © Jean Bobo 2026 · PBWY™*
