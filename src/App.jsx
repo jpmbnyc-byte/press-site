@@ -20,7 +20,6 @@ import Login from '@/pages/Login';
 import Register from '@/pages/Register';
 import ForgotPassword from '@/pages/ForgotPassword';
 import ResetPassword from '@/pages/ResetPassword';
-import Gospels from '@/pages/Gospels';
 import AuthBridge from '@/pages/AuthBridge';
 
 const AuthenticatedApp = () => {
@@ -43,7 +42,6 @@ const AuthenticatedApp = () => {
         <Route path="/series" element={<Series />} />
         <Route path="/series/:slug" element={<SeriesDetail />} />
         <Route path="/about" element={<About />} />
-        <Route path="/gospels" element={<Gospels />} />
         <Route path="/subscribe" element={<Subscribe />} />
         <Route path="/subscribe/success" element={<CheckoutSuccess />} />
         <Route path="/account" element={<Account />} />

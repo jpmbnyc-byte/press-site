@@ -5,7 +5,6 @@ import { RegisterProvider } from './Register';
 import ReaderMemoryLayer from './ReaderMemoryLayer';
 import ArticleContinuityLayer from './ArticleContinuityLayer';
 import EssayShareFreshnessLayer from './EssayShareFreshnessLayer';
-import GospelsDailyLayer from './GospelsDailyLayer';
 import SeriesAtmosphereLayer from './SeriesAtmosphereLayer';
 import { ThemeProvider } from '@/lib/hwTheme';
 
@@ -18,7 +17,6 @@ export default function Layout() {
           <ReaderMemoryLayer />
           <ArticleContinuityLayer />
           <EssayShareFreshnessLayer />
-          <GospelsDailyLayer />
           <SeriesAtmosphereLayer />
           <div className="flex-1 min-w-0 max-w-full overflow-x-clip">
             <main className="min-w-0 max-w-full overflow-x-clip pt-[5.5rem]">

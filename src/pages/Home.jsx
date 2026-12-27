@@ -359,39 +359,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="py-24 px-6 bg-[#0e0d0a]">
-        <div className="max-w-3xl mx-auto text-center animate-[hw-rise_0.8s_ease-out]">
-          <div className="font-mono text-[10px] tracking-[0.3em] uppercase text-[#c4a84a] mb-5">
-            Gospels Live
-          </div>
-          <h2 className="font-serif text-[clamp(28px,4vw,44px)] font-light text-[#f0e9d8] mb-6 leading-tight">
-            The oldest somatic map, spoken aloud.
-          </h2>
-          <p className="font-serif italic text-lg text-[#c8b99a] mb-4 max-w-xl mx-auto leading-relaxed">
-            Forty-eight documented instructions from Jesus, drawn from the biblical record — each
-            rendered in English and Latin for lingual distinction. Be not afraid / Nolite timere.
-            Regulation older than polyvagal theory. Draw a climate, or receive a command at random.
-          </p>
-          <p className="font-mono text-[9px] tracking-[0.22em] uppercase text-[#c8b99a]/70 mb-10">
-            Chamber practice · Learn Latin · Random draw
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Link
-              to="/gospels"
-              className="inline-block font-mono text-[10px] tracking-[0.3em] uppercase text-[#0e0d0a] bg-[#c4a84a] px-10 py-4 hover:bg-[#e0c870] transition-all duration-500"
-            >
-              Enter the Chamber →
-            </Link>
-            <Link
-              to="/gospels?view=archive"
-              className="inline-block font-mono text-[10px] tracking-[0.3em] uppercase text-[#F7F4EE] border border-[#F7F4EE] px-10 py-4 hover:bg-[#F7F4EE] hover:text-[#1C1C1C] transition-all duration-500"
-            >
-              Browse 48 Commands →
-            </Link>
-          </div>
-        </div>
-      </section>
-
       <section className="py-24 px-6 text-center border-t border-[rgba(108,87,89,0.18)]">
         <div className="max-w-xl mx-auto">
           <div className="font-serif text-[clamp(28px,4vw,40px)] font-light italic text-[var(--hw-ink)] leading-relaxed mb-8">

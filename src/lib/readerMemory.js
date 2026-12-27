@@ -166,28 +166,6 @@ export function recordArticleProgress(slug, value) {
   });
 }
 
-export function recordGospelReceived(id, { dailyKey } = {}) {
-  if (!id) return readReaderMemory();
-  const memory = readReaderMemory();
-  const now = new Date().toISOString();
-  const received = [...new Set([...(memory.gospels?.received || []), id])];
-  const daily = dailyKey
-    ? { ...(memory.gospels?.daily || {}), [dailyKey]: id }
-    : memory.gospels?.daily || {};
-  return writeReaderMemory({
-    ...memory,
-    gospels: {
-      received,
-      daily,
-      lastReceivedAt: now,
-    },
-  });
-}
-
-export function gospelReceivedCount(memory = readReaderMemory()) {
-  return memory.gospels?.received?.length || 0;
-}
-
 export function readerArticleEntries(memory = readReaderMemory()) {
   return Object.values(memory.articles || {}).sort(
     (a, b) => new Date(b?.lastReadAt || 0) - new Date(a?.lastReadAt || 0)

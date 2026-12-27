@@ -5,11 +5,9 @@ import { openBillingPortal } from '@/lib/stripeCheckout';
 import { getAppUnlockUrl, hasAppAccess, hasPressAccess } from '@/lib/membership';
 import { STRIPE_PLANS } from '@/lib/stripePlans';
 import {
-  gospelReceivedCount,
   readReaderMemory,
   readerArticleEntries,
 } from '@/lib/readerMemory';
-import { CHAMBER_COMMANDS } from '@/data/gospelCommands';
 
 function membershipLabel(user) {
   const plan = STRIPE_PLANS[user?.membership_plan];
@@ -76,7 +74,6 @@ export default function Account() {
   const inProgressNotes = fieldNotes.filter(
     entry => !entry.completed && (Number(entry.progress) || 0) >= 0.08
   ).length;
-  const gospelCount = gospelReceivedCount(readerMemory);
   const lastEntry = fieldNotes[0] || null;
 
   const openPortal = async () => {
@@ -105,7 +102,7 @@ export default function Account() {
           <div className="font-mono text-[9px] tracking-[0.28em] uppercase text-[#c4a84a] mb-5">
             Your movement through Human Weather
           </div>
-          <div className="grid grid-cols-3 gap-4 mb-6">
+          <div className="grid grid-cols-2 gap-4 mb-6">
             <div>
               <div className="font-serif text-3xl text-[#f0e9d8] leading-none">{fieldNotes.length}</div>
               <div className="font-mono text-[8px] tracking-[0.15em] uppercase text-[#c8b99a] mt-2">
@@ -116,14 +113,6 @@ export default function Account() {
               <div className="font-serif text-3xl text-[#f0e9d8] leading-none">{completedNotes}</div>
               <div className="font-mono text-[8px] tracking-[0.15em] uppercase text-[#c8b99a] mt-2">
                 Notes read
-              </div>
-            </div>
-            <div>
-              <div className="font-serif text-3xl text-[#f0e9d8] leading-none">
-                {gospelCount}<span className="text-base text-[#c8b99a]">/{CHAMBER_COMMANDS.length}</span>
-              </div>
-              <div className="font-mono text-[8px] tracking-[0.15em] uppercase text-[#c8b99a] mt-2">
-                Climates received
               </div>
             </div>
           </div>
@@ -148,12 +137,6 @@ export default function Account() {
               className="min-h-11 inline-flex items-center font-mono text-[9px] tracking-[0.22em] uppercase text-[#c8b99a] border-b border-[#c8b99a]/30 hover:text-[#c4a84a] hover:border-[#c4a84a]"
             >
               Open Journal
-            </Link>
-            <Link
-              to="/gospels"
-              className="min-h-11 inline-flex items-center font-mono text-[9px] tracking-[0.22em] uppercase text-[#c8b99a] border-b border-[#c8b99a]/30 hover:text-[#c4a84a] hover:border-[#c4a84a]"
-            >
-              Today&apos;s Gospel
             </Link>
           </div>
         </section>
