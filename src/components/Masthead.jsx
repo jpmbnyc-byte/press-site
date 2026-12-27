@@ -13,7 +13,6 @@ export default function Masthead() {
   const navItems = [
     { label: 'Journal', path: '/journal' },
     { label: 'Series', path: '/series' },
-    { label: 'Gospels', path: '/gospels' },
     { label: 'About', path: '/about' },
     { label: 'Subscribe', path: '/subscribe' },
   ];

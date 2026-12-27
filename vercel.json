@@ -2,6 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "redirects": [
     {
+      "source": "/gospels",
+      "destination": "https://www.humanweather.social/#commands",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "has": [
         {
