@@ -139,7 +139,7 @@ export default function About() {
                 of its relationships: how close are we, actually? How direct? How sustained?
               </p>
               <p>
-                He is a daily Catholic practitioner, a student of somatic neuroscience, and a writer who believes
+                He is a Christian, a believer in Christ who was raised Catholic. He is also a writer who thinks
                 the wellness industry has excluded the very people who need it most. Human Weather — and PBWY™ —
                 is built for the millions who have been left out of the conversation about what it means to be
                 well.
