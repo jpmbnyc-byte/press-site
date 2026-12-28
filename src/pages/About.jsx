@@ -88,12 +88,12 @@ export default function About() {
           <div className="flex-1">
             <div className="font-mono text-[9px] tracking-[0.3em] uppercase text-[#c4a84a] mb-4">III — The Practice</div>
             <h2 className="font-serif text-4xl font-light text-[#f0e9d8] mb-6">
-              The app is where the reading becomes regulation.
+              The app is where you answer the question.
             </h2>
             <p className="font-serif text-lg text-[#c8b99a] leading-relaxed mb-6 max-w-md">
-              The publication gives you the language. The app gives you the tools — a somatic map that reads what
-              your body is doing, and a set of regulated responses: breathwork, frequency therapy, light therapy,
-              sacred commands, solar intelligence, and the Sanctuary, a space of accumulated stillness.
+              The Press gives you the language. The app gives you a place to use it. Name your weather under the
+              real stars. Hear the commands of Jesus read aloud, each kept at the place where he said it. Write a
+              letter. Sit in a room with music.
             </p>
             <a
               href="https://humanweather.social"
